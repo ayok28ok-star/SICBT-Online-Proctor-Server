@@ -1,0 +1,6 @@
+{
+  "name": "SICBT-Online Proctor Server",
+  "description": "Server Proktor aplikasi SICBT-Online terintegrasi Google Spreadsheet & Apps Script untuk pengelolaan data ujian, bank soal, monitoring ANBK, daftar hadir PDF, berita acara, dan rekap nilai otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
